@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kestrel Goods — Complete Website Redesign &amp; Brand Identity Showcase</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23182026'/><path d='M9 22L16 9l7 13H9z' fill='none' stroke='%23C88A3B' stroke-width='2.2' stroke-linejoin='round'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Redesign Concept Banner -->
+  <div class="concept-strip">
+    <div class="container concept-inner">
+      <span>Live Redesign Prototype &mdash; Multi-Product Storefront + Product Detail + Contact + New Logo &amp; Brand System</span>
+      <button class="strip-link" data-nav="brand" type="button">Inspect New Logo &amp; Brand Guide</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <svg class="brand-logo" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#182026"/>
+          <path d="M10 24L18 10L26 24" stroke="#F8F7F4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M13.5 20H22.5" stroke="#C88A3B" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="18" cy="10" r="2.2" fill="#C88A3B"/>
+        </svg>
+        <div>
+          <div class="brand-wordmark">KESTREL</div>
+          <div class="brand-sub">Architectural Goods &amp; Supply</div>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button class="nav-link active" data-nav="home" type="button">Home</button>
+        <button class="nav-link" data-nav="catalog" type="button">Products</button>
+        <button class="nav-link" data-nav="brand" type="button">Logo &amp; Brand Style</button>
+        <button class="nav-link" data-nav="contact" type="button">Contact</button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="cartBtn" class="cart-btn" type="button">
+          <span>Inquiry Bag</span>
+          <span id="cartCount" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- VIEW: HOME -->
+    <section id="view-home" class="page-view active">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Modern Craft, Presented With Clarity Across Every Product.</h1>
+            <p class="hero-lead">
+              A clean, contemporary storefront architecture designed for multi-product small businesses—combining fast category discovery, scannable product specifications, and a cohesive visual identity from logo to checkout.
+            </p>
+            <div class="hero-btns">
+              <button class="btn-dark" data-nav="catalog" type="button">Explore Product Catalog</button>
+              <button class="btn-outline" data-nav="brand" type="button">View New Brand Identity</button>
+            </div>
+            <div class="hero-metrics">
+              <div><strong>48+</strong><span>Individual SKUs structured cleanly</span></div>
+              <div><strong>&lt; 2 clicks</strong><span>From home to full product specs</span></div>
+              <div><strong>100%</strong><span>Responsive mobile &amp; desktop grid</span></div>
+            </div>
+          </div>
+
+          <!-- Editorial Product Showcase Mosaic (Pure crisp SVG product studies) -->
+          <div class="hero-showcase">
+            <div class="showcase-card primary-card" id="heroFeaturedCard" role="button" tabindex="0"></div>
+            <div class="showcase-row">
+              <div class="mini-card">
+                <span class="mini-kicker">Consistent System</span>
+                <strong>Unified Typography &amp; Palette</strong>
+                <p>Fraunces editorial headings paired with clean DM Sans specs for instant hierarchy.</p>
+              </div>
+              <div class="mini-card">
+                <span class="mini-kicker">Conversion Ready</span>
+                <strong>Specs, Variants &amp; Quote Inquiry</strong>
+                <p>Every product page handles sizing, finishes, pricing, and direct contact seamlessly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Categories & Products -->
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Featured Product Range</h2>
+              <p>Click any individual product to inspect the redesigned Product Detail Page.</p>
+            </div>
+            <button class="text-btn" data-nav="catalog" type="button">View all 8 products</button>
+          </div>
+          <div id="homeFeaturedGrid" class="product-grid"></div>
+        </div>
+      </div>
+
+      <!-- Redesign Pillars -->
+      <div class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>What This Full Website Redesign Delivers</h2>
+              <p>Every page rebuilt around modern usability, brand polish, and effortless product browsing.</p>
+            </div>
+          </div>
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <h3>1. Refreshed Logo &amp; Brand Style</h3>
+              <p>Original geometric mark, responsive wordmark lockups, disciplined 4-color palette, and reusable typography tokens ready for web, packaging, and print.</p>
+            </article>
+            <article class="pillar-card">
+              <h3>2. High-Clarity Multi-Product Catalog</h3>
+              <p>Instant category filters, keyword search, price sorting, and clean visual cards so customers compare individual products without clutter.</p>
+            </article>
+            <article class="pillar-card">
+              <h3>3. Persuasive Product Detail Pages</h3>
+              <p>Structured galleries, finish/variant selectors, key specifications table, stock indicators, and direct add-to-inquiry or cart actions.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: PRODUCT CATALOG -->
+    <section id="view-catalog" class="page-view">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h1>Product Catalog</h1>
+              <p>Filter by category, search SKU or material, and open any item for full specifications.</p>
+            </div>
+            <div id="catalogCount" class="count-label"></div>
+          </div>
+
+          <div class="catalog-toolbar">
+            <input id="catSearch" type="search" placeholder="Search products, finishes, or SKU (e.g., Brass, Pendant, Walnut)..." />
+            <div class="cat-pills" id="catPills"></div>
+            <select id="catSort" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+
+          <div id="catalogGrid" class="product-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: PRODUCT DETAIL PAGE (PDP) -->
+    <section id="view-pdp" class="page-view">
+      <div class="section">
+        <div class="container">
+          <button id="pdpBackBtn" class="back-btn" type="button">&larr; Back to Product Catalog</button>
+          <div id="pdpContainer" class="pdp-layout"></div>
+          <div class="related-wrap">
+            <h2>Related Products</h2>
+            <div id="relatedGrid" class="product-grid four-col"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: NEW LOGO & BRAND STYLE GUIDE -->
+    <section id="view-brand" class="page-view">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h1>New Logo &amp; Brand Identity System</h1>
+              <p>A contemporary, adaptable identity system delivered alongside your website redesign (all customizable to your real company name and product line).</p>
+            </div>
+          </div>
+
+          <div class="brand-sheet-grid">
+            <!-- Logo Lockups -->
+            <div class="sheet-card">
+              <h3>Primary &amp; Reversed Logo Lockups</h3>
+              <div class="logo-stage light">
+                <svg width="46" height="46" viewBox="0 0 36 36" fill="none">
+                  <rect width="36" height="36" rx="8" fill="#182026"/>
+                  <path d="M10 24L18 10L26 24" stroke="#F8F7F4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M13.5 20H22.5" stroke="#C88A3B" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="18" cy="10" r="2.2" fill="#C88A3B"/>
+                </svg>
+                <div>
+                  <div class="stage-word">KESTREL</div>
+                  <div class="stage-sub">ARCHITECTURAL GOODS &amp; SUPPLY</div>
+                </div>
+              </div>
+
+              <div class="logo-stage dark">
+                <svg width="46" height="46" viewBox="0 0 36 36" fill="none">
+                  <rect width="36" height="36" rx="8" fill="#F8F7F4"/>
+                  <path d="M10 24L18 10L26 24" stroke="#182026" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M13.5 20H22.5" stroke="#C88A3B" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="18" cy="10" r="2.2" fill="#C88A3B"/>
+                </svg>
+                <div>
+                  <div class="stage-word light-text">KESTREL</div>
+                  <div class="stage-sub light-muted">ARCHITECTURAL GOODS &amp; SUPPLY</div>
+                </div>
+              </div>
+
+              <p class="sheet-note">Delivered as scalable vector SVG, EPS, PDF, and transparent PNGs plus favicon &amp; social avatar marks.</p>
+            </div>
+
+            <!-- Palette & Type -->
+            <div class="sheet-card">
+              <h3>Color Palette &amp; Typography</h3>
+              <div class="swatch-grid">
+                <div class="swatch">
+                  <div class="swatch-chip" style="background:#182026;"></div>
+                  <strong>Charcoal Slate</strong>
+                  <span>#182026 &middot; Primary</span>
+                </div>
+                <div class="swatch">
+                  <div class="swatch-chip" style="background:#C88A3B;"></div>
+                  <strong>Burnished Brass</strong>
+                  <span>#C88A3B &middot; Accent</span>
+                </div>
+                <div class="swatch">
+                  <div class="swatch-chip" style="background:#F6F4EF;border:1px solid #DDD8CE;"></div>
+                  <strong>Warm Alabaster</strong>
+                  <span>#F6F4EF &middot; Canvas</span>
+                </div>
+                <div class="swatch">
+                  <div class="swatch-chip" style="background:#2A5C4A;"></div>
+                  <strong>Botanical Spruce</strong>
+                  <span>#2A5C4A &middot; Status</span>
+                </div>
+              </div>
+
+              <div class="type-spec">
+                <div class="type-row">
+                  <div class="type-sample-display">Fraunces SemiBold</div>
+                  <div class="type-meta">Editorial display &amp; product headings &mdash; warm precision without generic SaaS sameness.</div>
+                </div>
+                <div class="type-row">
+                  <div class="type-sample-body">DM Sans Regular / Medium / Bold</div>
+                  <div class="type-meta">Clean geometric UI, navigation, tabular pricing, and technical specifications.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: CONTACT PAGE -->
+    <section id="view-contact" class="page-view">
+      <div class="section">
+        <div class="container contact-layout">
+          <div>
+            <h1>Contact &amp; Product Inquiries</h1>
+            <p class="hero-lead" style="color:var(--ink-muted);">
+              Have a question about bulk pricing, custom finishes, or product specifications? Send our team a message directly—or include items from your Inquiry Bag.
+            </p>
+            <div class="contact-details">
+              <div><strong>Email:</strong> hello@kestrelgoods.example</div>
+              <div><strong>Phone:</strong> +1 (516) 555-0182</div>
+              <div><strong>Business Hours:</strong> Mon&ndash;Fri, 9:00 AM &ndash; 6:00 PM</div>
+              <div><strong>Showroom &amp; Shipping:</strong> Nationwide &amp; international fulfillment</div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-card">
+            <h3>Send Us a Message</h3>
+            <div class="form-two">
+              <label><span>Full Name</span><input name="name" type="text" required placeholder="Your name" /></label>
+              <label><span>Email Address</span><input name="email" type="email" required placeholder="you@company.com" /></label>
+            </div>
+            <label>
+              <span>Inquiry Topic</span>
+              <select name="topic">
+                <option>Product Specification Question</option>
+                <option>Order &amp; Bulk Pricing Quote</option>
+                <option>Custom Finish / Sizing Request</option>
+                <option>General Support</option>
+              </select>
+            </label>
+            <label><span>Message</span><textarea id="contactMsg" name="message" rows="4" required placeholder="Tell us which products you are interested in..."></textarea></label>
+            <button class="btn-dark" type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>KESTREL &mdash; Website Redesign &amp; Brand System Prototype</strong>
+        <p>Built to showcase multi-product clarity, cohesive typography, new logo identity, and responsive UX.</p>
+      </div>
+      <div class="footer-nav">
+        <button class="foot-link" data-nav="home" type="button">Home</button>
+        <button class="foot-link" data-nav="catalog" type="button">Products</button>
+        <button class="foot-link" data-nav="brand" type="button">Brand Guide</button>
+        <button class="foot-link" data-nav="contact" type="button">Contact</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inquiry Bag Drawer -->
+  <div id="bagBackdrop" class="drawer-backdrop hidden">
+    <aside class="drawer" aria-label="Inquiry bag">
+      <div class="drawer-head">
+        <h3>Inquiry Bag</h3>
+        <button id="closeBagBtn" class="icon-btn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="bagItems" class="drawer-body"></div>
+      <div class="drawer-foot">
+        <div class="bag-total-row">
+          <span>Estimated Subtotal</span>
+          <strong id="bagTotal">$0.00</strong>
+        </div>
+        <button id="bagToContactBtn" class="btn-dark full-width" type="button">Proceed to Contact &amp; Quote</button>
+      </div>
+    </aside>
+  </div>
+
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
